@@ -1,0 +1,416 @@
+[
+  {
+    "kana": "あ",
+    "romaji": "a",
+    "row": "a",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Un a arrondi, avec trois gestes.",
+    "example": ""
+  },
+  {
+    "kana": "い",
+    "romaji": "i",
+    "row": "i",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Deux traits simples et légers.",
+    "example": ""
+  },
+  {
+    "kana": "う",
+    "romaji": "u",
+    "row": "u",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Un petit crochet surmonté d'un trait courbe.",
+    "example": ""
+  },
+  {
+    "kana": "え",
+    "romaji": "e",
+    "row": "e",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Une forme anguleuse en deux gestes.",
+    "example": ""
+  },
+  {
+    "kana": "お",
+    "romaji": "o",
+    "row": "o",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Un o avec une petite boucle finale.",
+    "example": ""
+  },
+  {
+    "kana": "か",
+    "romaji": "ka",
+    "row": "k",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Un trait vertical et deux gestes latéraux.",
+    "example": ""
+  },
+  {
+    "kana": "き",
+    "romaji": "ki",
+    "row": "k",
+    "type": "hiragana",
+    "strokes": 4,
+    "hint": "Quatre traits ; pense à deux petites barres.",
+    "example": ""
+  },
+  {
+    "kana": "く",
+    "romaji": "ku",
+    "row": "k",
+    "type": "hiragana",
+    "strokes": 1,
+    "hint": "Un seul angle ouvert.",
+    "example": ""
+  },
+  {
+    "kana": "け",
+    "romaji": "ke",
+    "row": "k",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Une ligne verticale et deux traits.",
+    "example": ""
+  },
+  {
+    "kana": "こ",
+    "romaji": "ko",
+    "row": "k",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Deux petites lignes horizontales.",
+    "example": ""
+  },
+  {
+    "kana": "さ",
+    "romaji": "sa",
+    "row": "s",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Deux traits horizontaux puis une courbe.",
+    "example": ""
+  },
+  {
+    "kana": "し",
+    "romaji": "shi",
+    "row": "s",
+    "type": "hiragana",
+    "strokes": 1,
+    "hint": "Une courbe descendante.",
+    "example": ""
+  },
+  {
+    "kana": "す",
+    "romaji": "su",
+    "row": "s",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Une boucle et une longue courbe.",
+    "example": ""
+  },
+  {
+    "kana": "せ",
+    "romaji": "se",
+    "row": "s",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Un trait horizontal traverse la forme.",
+    "example": ""
+  },
+  {
+    "kana": "そ",
+    "romaji": "so",
+    "row": "s",
+    "type": "hiragana",
+    "strokes": 1,
+    "hint": "Un trait fluide et anguleux.",
+    "example": ""
+  },
+  {
+    "kana": "た",
+    "romaji": "ta",
+    "row": "t",
+    "type": "hiragana",
+    "strokes": 4,
+    "hint": "Une forme composée de quatre traits.",
+    "example": ""
+  },
+  {
+    "kana": "ち",
+    "romaji": "chi",
+    "row": "c",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Une barre et une courbe descendante.",
+    "example": ""
+  },
+  {
+    "kana": "つ",
+    "romaji": "tsu",
+    "row": "t",
+    "type": "hiragana",
+    "strokes": 1,
+    "hint": "Une petite vague.",
+    "example": ""
+  },
+  {
+    "kana": "て",
+    "romaji": "te",
+    "row": "t",
+    "type": "hiragana",
+    "strokes": 1,
+    "hint": "Un trait courbe en forme de toit.",
+    "example": ""
+  },
+  {
+    "kana": "と",
+    "romaji": "to",
+    "row": "t",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Une ligne et un crochet.",
+    "example": ""
+  },
+  {
+    "kana": "な",
+    "romaji": "na",
+    "row": "n",
+    "type": "hiragana",
+    "strokes": 4,
+    "hint": "Une forme ample en quatre traits.",
+    "example": ""
+  },
+  {
+    "kana": "に",
+    "romaji": "ni",
+    "row": "n",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Deux lignes et un trait vertical courbe.",
+    "example": ""
+  },
+  {
+    "kana": "ぬ",
+    "romaji": "nu",
+    "row": "n",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Une boucle qui se referme.",
+    "example": ""
+  },
+  {
+    "kana": "ね",
+    "romaji": "ne",
+    "row": "n",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Un crochet suivi d'une boucle.",
+    "example": ""
+  },
+  {
+    "kana": "の",
+    "romaji": "no",
+    "row": "n",
+    "type": "hiragana",
+    "strokes": 1,
+    "hint": "Un cercle ouvert.",
+    "example": ""
+  },
+  {
+    "kana": "は",
+    "romaji": "ha",
+    "row": "h",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Deux traits verticaux et une boucle.",
+    "example": ""
+  },
+  {
+    "kana": "ひ",
+    "romaji": "hi",
+    "row": "h",
+    "type": "hiragana",
+    "strokes": 1,
+    "hint": "Une grande courbe en U.",
+    "example": ""
+  },
+  {
+    "kana": "ふ",
+    "romaji": "fu",
+    "row": "f",
+    "type": "hiragana",
+    "strokes": 4,
+    "hint": "Un centre léger avec des petits traits.",
+    "example": ""
+  },
+  {
+    "kana": "へ",
+    "romaji": "he",
+    "row": "h",
+    "type": "hiragana",
+    "strokes": 1,
+    "hint": "Un chevron simple.",
+    "example": ""
+  },
+  {
+    "kana": "ほ",
+    "romaji": "ho",
+    "row": "h",
+    "type": "hiragana",
+    "strokes": 4,
+    "hint": "Proche de は, avec un trait supplémentaire.",
+    "example": ""
+  },
+  {
+    "kana": "ま",
+    "romaji": "ma",
+    "row": "m",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Deux barres et une boucle.",
+    "example": ""
+  },
+  {
+    "kana": "み",
+    "romaji": "mi",
+    "row": "m",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Deux courbes souples.",
+    "example": ""
+  },
+  {
+    "kana": "む",
+    "romaji": "mu",
+    "row": "m",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Une boucle et une petite queue.",
+    "example": ""
+  },
+  {
+    "kana": "め",
+    "romaji": "me",
+    "row": "m",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Une boucle traversée.",
+    "example": ""
+  },
+  {
+    "kana": "も",
+    "romaji": "mo",
+    "row": "m",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Trois lignes horizontales/verticales.",
+    "example": ""
+  },
+  {
+    "kana": "や",
+    "romaji": "ya",
+    "row": "y",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Une forme ouverte en trois traits.",
+    "example": ""
+  },
+  {
+    "kana": "ゆ",
+    "romaji": "yu",
+    "row": "y",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Une boucle centrale et un trait.",
+    "example": ""
+  },
+  {
+    "kana": "よ",
+    "romaji": "yo",
+    "row": "y",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Une barre et une boucle.",
+    "example": ""
+  },
+  {
+    "kana": "ら",
+    "romaji": "ra",
+    "row": "r",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Un petit trait et une courbe.",
+    "example": ""
+  },
+  {
+    "kana": "り",
+    "romaji": "ri",
+    "row": "r",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Deux traits verticaux courbes.",
+    "example": ""
+  },
+  {
+    "kana": "る",
+    "romaji": "ru",
+    "row": "r",
+    "type": "hiragana",
+    "strokes": 1,
+    "hint": "Une courbe qui finit en boucle.",
+    "example": ""
+  },
+  {
+    "kana": "れ",
+    "romaji": "re",
+    "row": "r",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Un trait vertical puis une courbe.",
+    "example": ""
+  },
+  {
+    "kana": "ろ",
+    "romaji": "ro",
+    "row": "r",
+    "type": "hiragana",
+    "strokes": 1,
+    "hint": "Un angle qui se termine en boucle.",
+    "example": ""
+  },
+  {
+    "kana": "わ",
+    "romaji": "wa",
+    "row": "w",
+    "type": "hiragana",
+    "strokes": 2,
+    "hint": "Une forme proche de れ, plus ronde.",
+    "example": ""
+  },
+  {
+    "kana": "を",
+    "romaji": "wo",
+    "row": "w",
+    "type": "hiragana",
+    "strokes": 3,
+    "hint": "Rare comme particule, à reconnaître visuellement.",
+    "example": ""
+  },
+  {
+    "kana": "ん",
+    "romaji": "n",
+    "row": "n",
+    "type": "hiragana",
+    "strokes": 1,
+    "hint": "Une courbe finale, le son n.",
+    "example": ""
+  }
+]

@@ -1,0 +1,416 @@
+[
+  {
+    "kana": "ア",
+    "romaji": "a",
+    "row": "a",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ア et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "イ",
+    "romaji": "i",
+    "row": "i",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de イ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ウ",
+    "romaji": "u",
+    "row": "u",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de ウ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "エ",
+    "romaji": "e",
+    "row": "e",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de エ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "オ",
+    "romaji": "o",
+    "row": "o",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de オ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "カ",
+    "romaji": "ka",
+    "row": "k",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de カ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "キ",
+    "romaji": "ki",
+    "row": "k",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de キ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ク",
+    "romaji": "ku",
+    "row": "k",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ク et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ケ",
+    "romaji": "ke",
+    "row": "k",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de ケ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "コ",
+    "romaji": "ko",
+    "row": "k",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de コ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "サ",
+    "romaji": "sa",
+    "row": "s",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de サ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "シ",
+    "romaji": "shi",
+    "row": "s",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de シ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ス",
+    "romaji": "su",
+    "row": "s",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ス et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "セ",
+    "romaji": "se",
+    "row": "s",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de セ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ソ",
+    "romaji": "so",
+    "row": "s",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ソ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "タ",
+    "romaji": "ta",
+    "row": "t",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de タ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "チ",
+    "romaji": "chi",
+    "row": "c",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de チ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ツ",
+    "romaji": "tsu",
+    "row": "t",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de ツ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "テ",
+    "romaji": "te",
+    "row": "t",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de テ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ト",
+    "romaji": "to",
+    "row": "t",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ト et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ナ",
+    "romaji": "na",
+    "row": "n",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ナ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ニ",
+    "romaji": "ni",
+    "row": "n",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ニ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ヌ",
+    "romaji": "nu",
+    "row": "n",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ヌ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ネ",
+    "romaji": "ne",
+    "row": "n",
+    "type": "katakana",
+    "strokes": 4,
+    "hint": "Repère la silhouette de ネ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ノ",
+    "romaji": "no",
+    "row": "n",
+    "type": "katakana",
+    "strokes": 1,
+    "hint": "Repère la silhouette de ノ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ハ",
+    "romaji": "ha",
+    "row": "h",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ハ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ヒ",
+    "romaji": "hi",
+    "row": "h",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ヒ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "フ",
+    "romaji": "fu",
+    "row": "f",
+    "type": "katakana",
+    "strokes": 1,
+    "hint": "Repère la silhouette de フ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ヘ",
+    "romaji": "he",
+    "row": "h",
+    "type": "katakana",
+    "strokes": 1,
+    "hint": "Repère la silhouette de ヘ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ホ",
+    "romaji": "ho",
+    "row": "h",
+    "type": "katakana",
+    "strokes": 4,
+    "hint": "Repère la silhouette de ホ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "マ",
+    "romaji": "ma",
+    "row": "m",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de マ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ミ",
+    "romaji": "mi",
+    "row": "m",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de ミ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ム",
+    "romaji": "mu",
+    "row": "m",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ム et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "メ",
+    "romaji": "me",
+    "row": "m",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de メ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "モ",
+    "romaji": "mo",
+    "row": "m",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de モ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ヤ",
+    "romaji": "ya",
+    "row": "y",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ヤ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ユ",
+    "romaji": "yu",
+    "row": "y",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ユ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ヨ",
+    "romaji": "yo",
+    "row": "y",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de ヨ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ラ",
+    "romaji": "ra",
+    "row": "r",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ラ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "リ",
+    "romaji": "ri",
+    "row": "r",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de リ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ル",
+    "romaji": "ru",
+    "row": "r",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ル et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "レ",
+    "romaji": "re",
+    "row": "r",
+    "type": "katakana",
+    "strokes": 1,
+    "hint": "Repère la silhouette de レ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ロ",
+    "romaji": "ro",
+    "row": "r",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de ロ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ワ",
+    "romaji": "wa",
+    "row": "w",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ワ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ヲ",
+    "romaji": "wo",
+    "row": "w",
+    "type": "katakana",
+    "strokes": 3,
+    "hint": "Repère la silhouette de ヲ et distingue-la de son hiragana correspondant.",
+    "example": ""
+  },
+  {
+    "kana": "ン",
+    "romaji": "n",
+    "row": "n",
+    "type": "katakana",
+    "strokes": 2,
+    "hint": "Repère la silhouette de ン et distingue-la de son hiragana correspondant.",
+    "example": ""
+  }
+]
